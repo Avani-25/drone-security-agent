@@ -192,7 +192,7 @@ class DroneAgent:
         key = os.getenv("GEMINI_API_KEY")
         if not key:
             return None
-        model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
         prompt = f"{SYSTEM}\n\n{instruction}\n\nFACTS:\n{facts_text}"
         try:
             resp = requests.post(
