@@ -69,7 +69,7 @@ pytest -v
 ## 🌐 Live Demo
 
 - **Application:** https://drone-security-agent-dprpdgcpvwzkteesfpnivt.streamlit.app/
-- **Demo Video:** 
+- **Demo Video:** https://drive.google.com/drive/folders/1oMWds_TrmoDNzInir7lLGwR6nmIrrm5L
 
 ## 🚀 Future Enhancements
 
